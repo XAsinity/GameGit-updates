@@ -2,7 +2,7 @@
 
 Share game projects and big files with your team, on Windows 10 or 11.
 
-## [Download GameGit 1.2.3](https://github.com/XAsinity/GameGit-updates/raw/updates/GameGit-Setup.exe)
+## [Download GameGit 1.2.4](https://github.com/XAsinity/GameGit-updates/raw/updates/GameGit-Setup.exe)
 
 1. Open **GameGit-Setup.exe** and press **Install**. If Git is missing, it gets installed too.
 2. Windows may say **Windows protected your PC**, because the installer doesn't have a paid certificate. If you downloaded it from this page, choose **More info**, then **Run anyway**.
@@ -13,9 +13,9 @@ GameGit finds new versions by itself and asks before installing them. It refuses
 
 <details><summary>Check your download</summary>
 
-SHA-256 of GameGit-Setup.exe 1.2.3:
+SHA-256 of GameGit-Setup.exe 1.2.4:
 
-`61d46e15e89eb4ac9b69d2450eab313faf2d1828ce77202171151fffdcdd7dee`
+`8c69a27272fcb02bd521676ff090e931af54999ae9d67937e6773de21e4f199e`
 
 GameGit.ggup is the update package that GameGit downloads by itself.
 </details>
