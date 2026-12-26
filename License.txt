@@ -1,0 +1,47 @@
+GameGit license
+Version 1, December 25, 2026
+
+"We" is the maker of GameGit: Lelaco. "You" is the person using it. By installing or using GameGit, you agree to this. If you don't agree, don't use it.
+
+1. What you may do
+- Use GameGit for free, on as many computers as you like, alone or with a team.
+- Use it for hobby projects, school, and games you earn money with.
+- Send people to the official download page.
+- Make your own plugins and themes, change copies of the built-in ones, and share those.
+
+2. What you may not do
+- Sell or rent out GameGit, or put copies of it on other download sites.
+- Spread a changed GameGit, or say you made it.
+- Take out these texts or the notices of other makers.
+- Use it to break the law, or to get into computers or files that aren't yours.
+
+3. Your work stays yours
+Your projects, files and history belong to you and your team. Using GameGit gives us no rights to them.
+
+4. Who you share with is up to you
+You decide who gets into a project you host and what you accept from them. Only invite people you trust. GameGit checks incoming files, but no check catches everything.
+
+5. Keep a backup
+GameGit is made to never lose work, but every program can have mistakes and every drive can fail. Keep a copy of important projects somewhere else.
+
+6. No warranty
+GameGit comes as it is. As far as the law allows, we make no promises about it: not that it always works, that it has no mistakes, or that it fits what you need it for.
+
+7. Limits on what we owe
+As far as the law allows, we aren't responsible for damage that comes from using GameGit or from not being able to use it. That includes lost or damaged files, lost time and lost income. Some countries don't allow every limit in parts 6 and 7. You always keep the rights the law gives you.
+
+8. Services can change
+Updates and the meeting point are offered for free. They can change, have limits, or stop. Projects on your computers stay there, and sharing on your own network doesn't need the meeting point.
+
+9. When this ends
+You can stop at any time by removing GameGit. If you break part 2, your right to use it ends. Parts 3, 6 and 7 stay valid.
+
+10. If you're too young to agree
+If you're not old enough to make an agreement where you live, a parent or guardian has to agree for you.
+
+11. Other versions
+This text belongs to the version of GameGit it came with. A later version can come with a different one.
+
+GameGit uses software from others, under their own licenses. See "Other software".
+
+Questions: https://github.com/LelacoDev/GameGit-updates/issues (public, so leave out private details)

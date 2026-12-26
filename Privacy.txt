@@ -1,0 +1,45 @@
+GameGit and your privacy
+Version 1, December 25, 2026
+
+The short version: GameGit has no account, no ads and no statistics, and we never get your files. Your projects stay on your computers and go to the people you share them with.
+
+"We" is the maker of GameGit: Lelaco.
+
+What stays on your PC
+Your settings, project list and sharing keys. If you host, also the shared copy and the activity record. They're in GameGit's "data" folder. Removing GameGit leaves that folder, so you can delete it yourself.
+
+What the people in a shared project see
+- The name you type in GameGit, the work you publish, and the name and email set in Git on your PC, because those are part of every commit.
+- On the Team page: the names of files you changed but haven't published, how many lines, and the note you type. Never what's in them. You can hide this.
+- On the Board: what you post and how you react.
+
+The activity record
+Whoever hosts a project keeps a record on their own PC. It holds:
+- the name you typed, a code for your computer, and your IP address each time you connect
+- when you come and go
+- every file you send or download: its name, size, time and a fingerprint of its contents
+- files you lock, private branch names you choose to show, and what the host decided about your work
+
+You're asked to agree before you join. You can see your own part under Sharing. The host picks how long it's kept, can export it, and can erase your details after you leave. The host is responsible for it. We can't see it.
+
+When GameGit uses the internet
+- Updates: it looks for a new version twice a day at the update address, which is on GitHub. GitHub sees your IP address. You can turn this off under Settings > Updates.
+- The meeting point: only if the host turned on connections over the internet. It passes scrambled data between your computers and has no key to read it. It sees both IP addresses, when you connect and how much you send, and doesn't save them. The host gets the IP address of whoever connects. The meeting point runs on servers of Cloudflare, which handles the traffic under its own privacy policy.
+- GitHub: only for projects you keep there. GitHub's own terms count for those.
+- Donating or asking to see the code: only if you press that button. It opens a page in your browser, and that site's own terms count there.
+- Installing: if Git, Git LFS or Microsoft WebView2 is missing, the installer gets it through Windows' own package manager.
+
+Other companies' programs
+- GameGit's window is drawn by Microsoft WebView2, a part of Windows. GameGit's pages can't go online, but Microsoft may collect technical data about WebView2 itself, depending on your Windows privacy settings.
+- If you connect an AI app, it can read your project and board through GameGit. What it reads goes to that AI's company, under its terms.
+
+Children
+If you're under 18, ask a parent or guardian before you join a shared project, because the host records your IP address and what you send.
+
+If you host for others
+You decide who gets in and how long the record is kept. Privacy laws differ by country and are stricter for children and companies, so get advice before you use GameGit with the public.
+
+When this changes
+A new version of GameGit can come with a new version of this text. If what the activity record keeps changes, people are asked to agree again.
+
+Questions: https://github.com/LelacoDev/GameGit-updates/issues (public, so leave out private details)
