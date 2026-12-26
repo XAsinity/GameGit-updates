@@ -6,7 +6,7 @@ The short version: GameGit has no account, no ads and no statistics, and we neve
 "We" is the maker of GameGit: Lelaco.
 
 What stays on your PC
-Your settings, project list and sharing keys. If you host, also the shared copy and the activity record. They're in GameGit's "data" folder. Removing GameGit leaves that folder, so you can delete it yourself.
+Your settings, project list and sharing keys. If you host, also the shared copy and the activity record. They're in GameGit's "data" folder. GameGit also keeps copies of unfinished work and older versions inside each project, so you can go back. Those copies never leave your PC. Removing GameGit leaves that folder, so you can delete it yourself.
 
 What the people in a shared project see
 - The name you type in GameGit, the work you publish, and the name and email set in Git on your PC, because those are part of every commit.

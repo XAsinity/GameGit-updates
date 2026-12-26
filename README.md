@@ -2,7 +2,7 @@
 
 Share game projects and big files with your team, on Windows 10 or 11.
 
-## [Download GameGit 1.2.7](https://github.com/LelacoDev/GameGit-updates/raw/updates/GameGit-Setup.exe)
+## [Download GameGit 1.2.8](https://github.com/LelacoDev/GameGit-updates/raw/updates/GameGit-Setup.exe)
 
 1. Open **GameGit-Setup.exe** and press **Install**. If Git is missing, it gets installed too.
 2. Windows may say **Windows protected your PC**, because the installer doesn't have a paid certificate. If you downloaded it from this page, choose **More info**, then **Run anyway**.
@@ -21,9 +21,9 @@ GameGit's code is private. If you check software for security, or think the code
 
 <details><summary>Check your download</summary>
 
-SHA-256 of GameGit-Setup.exe 1.2.7:
+SHA-256 of GameGit-Setup.exe 1.2.8:
 
-`fad965a2cdff476aa5c7f9ea310eccf0f84429f888c074566002d5caf156f072`
+`00dd09995ebaf5b674ecc7b9311689e0bcf4cd19e56636235879c410d62239d1`
 
 GameGit.ggup is the update package that GameGit downloads by itself.
 </details>
